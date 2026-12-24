@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="docs/screenshots/banner.png"
+       width="100%"
+       alt="NIGHTHAWK X Banner">
+</div>
+
  <div align="center">
 
 # NIGHTHAWK X
