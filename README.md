@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/screenshots/banner.png"
+  <img src="docs/banner.png"
        width="100%"
        alt="NIGHTHAWK X Banner">
 </div>
