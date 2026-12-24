@@ -149,6 +149,12 @@ python -m pip install -r requirements.txt
 
 ## Launch the Web Dashboard
 
+<div align="center">
+  <img src="docs/scan-results.png"
+       width="100%"
+       alt="NIGHTHAWK X Banner">
+</div>
+
 After installing the dependencies, start the application:
 
 ```bash
