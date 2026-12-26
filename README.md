@@ -4,6 +4,8 @@
 
 # NIGHTHAWK X
 
+![Subsection](https://img.shields.io/badge/◆-CROSS-PLATFORM%20WEB%20SECURITY%20ASSESSMENT%20TOOLKIT-007F79?style=flat-square&labelColor=1B2430)
+
 ### Cross-Platform Web Security Assessment Toolkit
 
 **Inspect. Understand. Improve.**
@@ -19,11 +21,15 @@ A Python-powered security assessment tool with a modern web dashboard and comman
 
 ---
 
+![Section 1](https://img.shields.io/badge/SECTION%2001%20%E2%80%A2%20%E2%9C%A6%20PROJECT%20NAVIGATION-00A99A?style=for-the-badge&labelColor=111827)
+
 ## ✦ Project navigation
 
 [Overview](#overview) · [Features](#key-features) · [Interface](#interface) · [Installation](#installation) · [Dashboard](#launch-the-web-dashboard) · [CLI](#command-line-usage) · [Architecture](#project-architecture) · [Safety](#safety-scope-and-responsible-use)
 
 ---
+
+![Section 2](https://img.shields.io/badge/SECTION%2002%20%E2%80%A2%20OVERVIEW-00A99A?style=for-the-badge&labelColor=111827)
 
 ## Overview
 
@@ -40,7 +46,11 @@ NIGHTHAWK X focuses on low-impact checks, readable evidence, and practical remed
 
 ---
 
+![Section 3](https://img.shields.io/badge/SECTION%2003%20%E2%80%A2%20KEY%20FEATURES-00A99A?style=for-the-badge&labelColor=111827)
+
 ## Key Features
+
+![Subsection](https://img.shields.io/badge/◆-WEB%20SECURITY%20ASSESSMENT-007F79?style=flat-square&labelColor=1B2430)
 
 ### Web Security Assessment
 
@@ -56,6 +66,8 @@ NIGHTHAWK X focuses on low-impact checks, readable evidence, and practical remed
 - Server and technology banner observation.
 - `robots.txt` and `security.txt` availability checks.
 
+![Subsection](https://img.shields.io/badge/◆-SECURITY%20FINDINGS-007F79?style=flat-square&labelColor=1B2430)
+
 ### Security Findings
 
 Each reported finding can include:
@@ -68,6 +80,8 @@ Each reported finding can include:
 
 The goal is not simply to display warnings, but to help users understand what was observed and what they can do about it.
 
+![Subsection](https://img.shields.io/badge/◆-DASHBOARD%20AND%20REPORTING-007F79?style=flat-square&labelColor=1B2430)
+
 ### Dashboard and Reporting
 
 - Browser-based Flask dashboard.
@@ -76,6 +90,8 @@ The goal is not simply to display warnings, but to help users understand what wa
 - Local SQLite scan history.
 - JSON report export.
 - Browser-based print-to-PDF workflow.
+
+![Subsection](https://img.shields.io/badge/◆-COMMAND-LINE%20INTERFACE-007F79?style=flat-square&labelColor=1B2430)
 
 ### Command-Line Interface
 
@@ -86,6 +102,8 @@ The goal is not simply to display warnings, but to help users understand what wa
 
 ---
 
+![Section 4](https://img.shields.io/badge/SECTION%2004%20%E2%80%A2%20INTERFACE-00A99A?style=for-the-badge&labelColor=111827)
+
 ## Interface
 
 NIGHTHAWK X includes a web dashboard for interacting with the assessment engine and reviewing results.
@@ -95,6 +113,8 @@ The dashboard is designed to keep scan information, findings, and supporting evi
 *Screenshots can be added to this section as the project interface evolves.*
 
 ---
+
+![Section 5](https://img.shields.io/badge/SECTION%2005%20%E2%80%A2%20ASSESSMENT%20PROFILES-00A99A?style=for-the-badge&labelColor=111827)
 
 ## Assessment Profiles
 
@@ -109,7 +129,11 @@ The `safe-active` profile does not perform exploitation or submit application fo
 
 ---
 
+![Section 6](https://img.shields.io/badge/SECTION%2006%20%E2%80%A2%20INSTALLATION-00A99A?style=for-the-badge&labelColor=111827)
+
 ## Installation
+
+![Subsection](https://img.shields.io/badge/◆-REQUIREMENTS-007F79?style=flat-square&labelColor=1B2430)
 
 ### Requirements
 
@@ -118,12 +142,16 @@ The `safe-active` profile does not perform exploitation or submit application fo
 - Internet connection for installing Python dependencies.
 - Permission to assess the selected target.
 
+![Subsection](https://img.shields.io/badge/◆-1.%20CLONE%20THE%20REPOSITORY-007F79?style=flat-square&labelColor=1B2430)
+
 ### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/DENJI-MAX/NIGHTHAWK-X.git
 cd NIGHTHAWK-X
 ```
+
+![Subsection](https://img.shields.io/badge/◆-2.%20CREATE%20A%20VIRTUAL%20ENVIRONMENT-007F79?style=flat-square&labelColor=1B2430)
 
 ### 2. Create a Virtual Environment
 
@@ -141,6 +169,8 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
+![Subsection](https://img.shields.io/badge/◆-3.%20INSTALL%20DEPENDENCIES-007F79?style=flat-square&labelColor=1B2430)
+
 ### 3. Install Dependencies
 
 ```bash
@@ -148,6 +178,8 @@ python -m pip install -r requirements.txt
 ```
 
 ---
+
+![Section 7](https://img.shields.io/badge/SECTION%2007%20%E2%80%A2%20LAUNCH%20THE%20WEB%20DASHBOARD-00A99A?style=for-the-badge&labelColor=111827)
 
 ## Launch the Web Dashboard
 
@@ -173,15 +205,21 @@ The dashboard runs locally on your machine.
 
 ---
 
+![Section 8](https://img.shields.io/badge/SECTION%2008%20%E2%80%A2%20COMMAND-LINE%20USAGE-00A99A?style=for-the-badge&labelColor=111827)
+
 ## Command-Line Usage
 
 NIGHTHAWK X can also be used without opening the web dashboard.
+
+![Subsection](https://img.shields.io/badge/◆-PASSIVE%20ASSESSMENT-007F79?style=flat-square&labelColor=1B2430)
 
 ### Passive Assessment
 
 ```bash
 python cli.py https://example.com --profile passive --confirm-authorized --json report.json
 ```
+
+![Subsection](https://img.shields.io/badge/◆-SAFE-ACTIVE%20ASSESSMENT-007F79?style=flat-square&labelColor=1B2430)
 
 ### Safe-Active Assessment
 
@@ -194,6 +232,8 @@ Replace `example.com` with a target you own or have explicit permission to asses
 The `--json` option exports the assessment results to the specified JSON file.
 
 ---
+
+![Section 9](https://img.shields.io/badge/SECTION%2009%20%E2%80%A2%20PROJECT%20ARCHITECTURE-00A99A?style=for-the-badge&labelColor=111827)
 
 ## Project Architecture
 
@@ -239,6 +279,8 @@ NIGHTHAWK-X/
 
 ---
 
+![Section 10](https://img.shields.io/badge/SECTION%2010%20%E2%80%A2%20SAFETY%2C%20SCOPE%20AND%20RESPONSIBLE%20USE-00A99A?style=for-the-badge&labelColor=111827)
+
 ## Safety, Scope and Responsible Use
 
 NIGHTHAWK X is intended for authorized security assessment and defensive review.
@@ -266,6 +308,8 @@ A reported issue is an observation that may need manual validation. It should no
 
 ---
 
+![Section 11](https://img.shields.io/badge/SECTION%2011%20%E2%80%A2%20TECHNOLOGY%20STACK-00A99A?style=for-the-badge&labelColor=111827)
+
 ## Technology Stack
 
 | Technology | Purpose |
@@ -280,6 +324,8 @@ A reported issue is an observation that may need manual validation. It should no
 | GitHub Actions | Automated workflow checks |
 
 ---
+
+![Section 12](https://img.shields.io/badge/SECTION%2012%20%E2%80%A2%20DEVELOPMENT%20AND%20TESTING-00A99A?style=for-the-badge&labelColor=111827)
 
 ## Development and Testing
 
@@ -299,6 +345,8 @@ Before submitting changes, please keep the following in mind:
 
 ---
 
+![Section 13](https://img.shields.io/badge/SECTION%2013%20%E2%80%A2%20ROADMAP-00A99A?style=for-the-badge&labelColor=111827)
+
 ## Roadmap
 
 The following items represent possible future development directions. They are not claims about features already available.
@@ -312,6 +360,8 @@ The following items represent possible future development directions. They are n
 
 ---
 
+![Section 14](https://img.shields.io/badge/SECTION%2014%20%E2%80%A2%20DISCLAIMER-00A99A?style=for-the-badge&labelColor=111827)
+
 ## Disclaimer
 
 NIGHTHAWK X is provided for educational, defensive, and authorized security assessment purposes.
@@ -322,6 +372,8 @@ Users are responsible for obtaining permission and complying with applicable law
 
 ---
 
+![Section 15](https://img.shields.io/badge/SECTION%2015%20%E2%80%A2%20LICENSE-00A99A?style=for-the-badge&labelColor=111827)
+
 ## License
 
 This project is distributed under the **MIT License**.
@@ -331,6 +383,8 @@ See the [LICENSE](LICENSE) file for details.
 ---
 
 <div align="center">
+
+![Subsection](https://img.shields.io/badge/◆-NIGHTHAWK%20X-007F79?style=flat-square&labelColor=1B2430)
 
 ### NIGHTHAWK X
 
