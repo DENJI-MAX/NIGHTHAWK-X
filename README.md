@@ -1,25 +1,27 @@
-<div align="center">\n\n<img src="https://capsule-render.vercel.app/api?type=cylinder&height=240&color=0%3A070b12%2C50%3A10243a%2C100%3Aff8a3d&text=NIGHTHAWK%20X&fontColor=ffffff&fontSize=54&fontAlignY=43&desc=CROSS-PLATFORM%20SECURITY%20TOOLKIT&descAlignY=65&descSize=17&animation=fadeIn&font=Rajdhani" width="100%" alt="NIGHTHAWK X animated banner" />\n\n</div>\n\n<div align="center">
-  <img src="docs/banner.png"
-       width="100%"
-       alt="NIGHTHAWK X Banner">
-</div>
+<div align="center">
 
- <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0%3A080D16%2C52%3A12304A%2C100%3A00B7A8&text=NIGHTHAWK%20X&fontColor=ffffff&fontSize=58&fontAlignY=42&desc=CROSS-PLATFORM%20WEB%20SECURITY%20ASSESSMENT&descAlignY=65&descSize=15&animation=fadeIn&font=Rajdhani" width="100%" alt="Animated NIGHTHAWK X banner" />
 
 # NIGHTHAWK X
 
 ### Cross-Platform Web Security Assessment Toolkit
 
-**A Python-powered security assessment tool with a modern web dashboard and command-line interface.**
+**Inspect. Understand. Improve.**
+
+A Python-powered security assessment tool with a modern web dashboard and command-line interface.
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-0078D6?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/DENJI-MAX/NIGHTHAWK-X)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-2.0.0-orange?style=for-the-badge)](https://github.com/DENJI-MAX/NIGHTHAWK-X)
-
-**Inspect. Understand. Improve.**
+[![License](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](LICENSE)
+[![Version](https://img.shields.io/badge/Version-2.0.0-00a99a?style=for-the-badge)](https://github.com/DENJI-MAX/NIGHTHAWK-X)
 
 </div>
+
+---
+
+## ✦ Project navigation
+
+[Overview](#overview) · [Features](#key-features) · [Interface](#interface) · [Installation](#installation) · [Dashboard](#launch-the-web-dashboard) · [CLI](#command-line-usage) · [Architecture](#project-architecture) · [Safety](#safety-scope-and-responsible-use)
 
 ---
 
