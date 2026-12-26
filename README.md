@@ -21,6 +21,22 @@ A Python-powered security assessment tool with a modern web dashboard and comman
 
 </div>
 
+<div align="center">
+
+<img src="docs/banner.png" width="94%" alt="NIGHTHAWK X visual identity banner">
+
+<table>
+<tr>
+<td align="center"><strong>01 · INSPECT</strong><br><sub>Review observable web security signals</sub></td>
+<td align="center"><strong>02 · UNDERSTAND</strong><br><sub>Read evidence and severity context</sub></td>
+<td align="center"><strong>03 · IMPROVE</strong><br><sub>Apply practical defensive fixes</sub></td>
+</tr>
+</table>
+
+<a href="#installation">GET STARTED</a> · <a href="#key-features">EXPLORE FEATURES</a> · <a href="#safety-scope-and-responsible-use">RESPONSIBLE USE</a>
+
+</div>
+
 ---
 
 ![Section 1](https://img.shields.io/badge/SECTION%2001%20%E2%80%A2%20%E2%9C%A6%20PROJECT%20NAVIGATION-00A99A?style=for-the-badge&labelColor=111827)
@@ -110,9 +126,13 @@ The goal is not simply to display warnings, but to help users understand what wa
 
 NIGHTHAWK X includes a web dashboard for interacting with the assessment engine and reviewing results.
 
-The dashboard is designed to keep scan information, findings, and supporting evidence organized in one place.
+The dashboard keeps scan information, findings, and supporting evidence organized in one place.
 
-*Screenshots can be added to this section as the project interface evolves.*
+<div align="center">
+  <img src="docs/scan-results.png" width="94%" alt="NIGHTHAWK X scan results dashboard">
+  <br>
+  <sub>ASSESSMENT VIEW · FINDINGS · EVIDENCE</sub>
+</div>
 
 ---
 
